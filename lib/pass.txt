@@ -1,0 +1,3 @@
+GyJO16IVCdmx3Mym
+jovanysameh991_db_user
+mongodb+srv://jovanysameh991_db_user:GyJO16IVCdmx3Mym@cluster0.dqnwcgi.mongodb.net/
